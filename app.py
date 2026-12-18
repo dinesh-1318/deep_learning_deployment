@@ -11,7 +11,6 @@ from PIL import Image, ImageOps
 
 model = tf.keras.models.load_model("mnist_cnn.keras")
 
-
 # 3. Create Web Application
 
 st.title("MNIST Digit Classifier")
