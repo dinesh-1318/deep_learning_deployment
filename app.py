@@ -23,7 +23,7 @@ upload_file = st.file_uploader(
 
 #process upload image
 
-if upload_file is not Non:
+if upload_file is not Null
   image = Image.open(upload_file).convert("L")
   st.image(image,caption="Upload Image")
   image = image.resize((28,28))
